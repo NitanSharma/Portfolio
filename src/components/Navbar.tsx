@@ -71,7 +71,7 @@ export default function Navbar() {
         </div>
 
         <Link
-          href="/Nitin_Resume.pdf"
+          href="/Resume.pdf"
           download
           className="border-2 border-[#0AFF9D] px-6 py-2 rounded-md text-[#0AFF9D] hover:bg-[#0AFF9D] hover:text-black transition duration-300"
         >
